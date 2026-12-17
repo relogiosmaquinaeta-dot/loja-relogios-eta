@@ -1,0 +1,125 @@
+/*Cores*/
+:root {
+--csCorPrincipal:#201f1f;
+--csBotoes:#30a77e;
+--csSuporte:#27bf64;
+--csSuporteIcone:#ffffff;
+--csInfoDestaque:#f1f1f1;
+--csInfoDestaqueTxt:#565656;
+--csCab:#ffffff;
+--csCabTxt:#201f1f;
+--csBusca:#f6f6f6;
+--csBuscaTxt:#808080;
+--csCarrinhoqtd:#30a77e;
+--csCarrinhoqtdn:#ffffff;
+--csMenu:#201f1f;
+--csMenuTxt:#ffffff;
+--csTodasCategorias:#ffffff;
+--csOfertas:#2b2a2a;
+--csOfertasTxt:#ffffff;
+--csBandeiraDesconto:#ee8403;
+--csBp1:#ee8403;
+--csBp2:#4a93d4;
+--csBp3:#6aa84f;
+
+--cFundo:#ffffff;
+--cBotoes:#199a64;
+--cBotoesTxt:#ffffff;
+--cTitulos:#201f1f;
+--cAlerta:#199a64;
+--cdP:#b12760;
+--cSuporte:#199a64;
+--cSuporteIcone:#ffffff;
+--cBarra:#ffffff;
+--cBarraTxt:#606060;
+--cInfoDestaque:#199a64;
+--cInfoDestaqueIcone:#ffffff;
+--cInfoDestaqueTxt:#ffffff;
+--cCab:#ffffff;
+--cCabIcones:#000000;
+--cCabTxt:#000000;
+--cBusca:#f6f6f6;
+--cBuscaTxt:#808080;
+--cCarrinhoqtd:#199a64;
+--cCarrinhoqtdn:#ffffff;
+--cMenu:#ffffff;
+--cMenuTxt:#201f1f;
+--cTodasCategoriasIcone:#199a64;
+--cTodasCategoriasTxt:#201f1f;
+--cOfertas:#201f1f;
+--cOfertasTxt:#199a64;
+--cOfertasT:#199a64;
+--cOfertasL:#199a64;
+--cOfertasLTxt:#ffffff;
+--cBannerF:#199a64;
+--cBannerN:#ffffff;
+--cBannerP:#ffffff;
+--cBannerB:#199a64;
+--cBannerBTxt:#ffffff;
+--cTarja:#ffffff;
+--cTarjaIcone:#201f1f;
+--cTarjaTxt:#199a64;
+--cTarjaSub:#201f1f;
+--cPreco:#199a64;
+--cPix:#f3f6f4;
+--cPixIcone:#199a64;
+--cPixTxt:#201f1f;
+--cBotaoWP:#ffffff;
+--cBotaoWPTxt:#199a64;
+--cBotaoWPBorda:#199a64;
+--cBandeiraDesconto:#199a64;
+--cBandeiraDescontoTxt:#ffffff;
+--cBandeiraFrete:#199a64;
+--cBandeiraFreteTxt:#ffffff;
+--cBp1:#e69138;
+--cBp1Txt:#ffffff;
+--cBp2:#c12c2c;
+--cBp2Txt:#ffffff;
+--cBp3:#653239;
+--cBp3Txt:#ffffff;
+--cVMarcas:#f7f7f7;
+--cVMarcasTxt:#201f1f;
+--cVVideo:#f7f7f7;
+--cVVideoTxt:#201f1f;
+--cVBlog:#ffffff;
+--cVBlogTxt:#201f1f;
+--cVBlogD:#199a64;
+--cVDepoimentos:#f7f7f7;
+--cVDepoimentosTxt:#201f1f;
+--cNewsletter:#ffffff;
+--cNewsletterTxt:#201f1f;
+--cNewsletterCaixa:#f6f6f6;
+--cNewsletterCaixaTxt:#323232;
+--cRodape:#ffffff;
+--cRodapeTxt:#201f1f;
+--cRodapeRedes:#f3f3f3;
+--cRodapeRedesTxt:#424242;
+--cRodapeInferior:#ffffff;
+--cRodapeInferiorTxt:#201f1f;
+--cLancamento:#199a64;
+--cDesc:#f9f9f9;
+--cDescTxt:#201f1f;
+}
+
+.vitrine-produtos {order:8}
+.vitrine-destaque {order:1}
+.vitrine-mas-vendido {order:2}
+.vitrine-lancamento {order:5}
+.vitrine-instagram {order:8}
+.vitrine-marcas {order:3}
+.vitrine-video {order:4}
+.vitrine-depoimentos {order:9}
+.vitrine-blog {order:6}
+
+.produto-descricao {order:1}
+.produto-comentarios {order:3}
+.produto-aproveite {order:4}
+.produto-comprejunto {order:2}
+
+.pagina-categoria .banner.vitrine {order:2}
+.pagina-categoria #listagemProdutos {order:4}
+.categoria-descricao {order:1}
+.categoria-newsletter {order:3}
+
+/* Fonte da loja*/
+body, input, select, .titulo, button, textarea, .pagina-pagina .caixa-sombreada p {font-family:Dosis};
