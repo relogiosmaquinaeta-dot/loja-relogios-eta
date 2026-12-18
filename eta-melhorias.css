@@ -1,0 +1,105 @@
+/* ETA — aprimoramento visual independente, v1 */
+#descricao,
+#descricao p,
+#descricao li,
+#descricao span,
+#descricao strong,
+#descricao div {
+  font-size: 18px !important;
+  line-height: 1.7 !important;
+  overflow-wrap: break-word;
+}
+#descricao h1,#descricao h2,#descricao h3,#descricao h4 {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  margin: 18px 0 10px;
+}
+#descricao p { margin-bottom: 14px !important; }
+#descricao ul,#descricao ol { margin-bottom: 16px; }
+#descricao li { margin-bottom: 4px; }
+#descricao img { max-width: 100%; height: auto; }
+#descricao iframe { max-width: 100%; }
+
+/* Proporções consistentes nas vitrines, sem cortar a foto. */
+.listagem-item:not(.video-produto) .imagem-produto img {
+  object-fit: contain !important;
+  max-width: 100%;
+}
+.listagem-item .nome-produto {
+  line-height: 1.35 !important;
+  overflow-wrap: anywhere;
+}
+.listagem-item .preco-promocional, .listagem-item .preco-venda {
+  font-variant-numeric: tabular-nums;
+}
+.listagem-item .preco-promocional { font-size: 1.25rem !important; }
+.pagina-produto .principal .preco-promocional {
+  font-variant-numeric: tabular-nums;
+}
+.listagem-item .preco-parcela, .pagina-produto .preco-parcela {
+  line-height: 1.45 !important;
+}
+.eta-info-comercial {
+  box-sizing: border-box; width: 100%; margin: 8px 0; padding: 10px;
+  background: #f0f7f3; color: #183e2e; border: 1px solid #cbded3;
+  border-radius: 6px; text-align: center; overflow-wrap: anywhere;
+}
+.eta-info-comercial .eta-info-label {
+  display: block; font-size: 12px; line-height: 1.4; font-weight: 600;
+}
+.eta-info-comercial .eta-info-valor {
+  display: block; font-size: 20px; line-height: 1.25; font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 767px) {
+  #descricao,#descricao p,#descricao li,#descricao span,#descricao strong,#descricao div {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+  }
+  #descricao h1,#descricao h2,#descricao h3,#descricao h4 {
+    font-size: 18px !important;
+  }
+  .listagem-item .nome-produto { font-size: 15px !important; }
+  .listagem-item .preco-promocional { font-size: 1.12rem !important; }
+  .eta-info-comercial .eta-info-valor { font-size: 17px; }
+}
+
+.eta-info-comercial .eta-info-link {
+  display: flex !important; justify-content: center; align-items: center;
+  gap: 6px; box-sizing: border-box; width: 100%; min-height: 42px;
+  margin: 8px 0 5px; padding: 8px 6px; border-radius: 5px;
+  color: #fff !important; background: #128348; font-weight: 700 !important;
+  text-decoration: none !important; font-size: 14px; line-height: 1.25;
+}
+.eta-info-comercial .eta-info-link:hover { background: #0d6939; }
+.eta-info-comercial .eta-info-link svg,
+.eta-info-comercial .eta-info-link img {
+  width: 18px !important; height:18px !important; flex: 0 0 18px;
+}
+.eta-info-comercial .eta-info-link svg { fill: currentColor !important; }
+.eta-info-comercial .eta-info-link svg path { fill: currentColor !important; }
+.eta-info-native-replaced { display: none !important; }
+@media (max-width:767px) {
+  .eta-info-comercial { padding: 6px; }
+  .eta-info-comercial .eta-info-link { font-size: 12px; }
+  .eta-info-comercial .eta-info-label {font-size:11px;}
+}
+
+/* Uniformiza o espaço de foto só nas vitrines convencionais. */
+#listagemProdutos .listagem-item .imagem-produto,
+.vitrine-produtos .listagem-item .imagem-produto,
+.vitrine-destaque .listagem-item .imagem-produto,
+.vitrine-mas-vendido .listagem-item .imagem-produto,
+.vitrine-lancamento .listagem-item .imagem-produto {
+  aspect-ratio: 1 / 1; height: auto !important;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+#listagemProdutos .listagem-item .imagem-produto img,
+.vitrine-produtos .listagem-item .imagem-produto img,
+.vitrine-destaque .listagem-item .imagem-produto img,
+.vitrine-mas-vendido .listagem-item .imagem-produto img,
+.vitrine-lancamento .listagem-item .imagem-produto img {
+  width: 100% !important; height: 100% !important; object-fit: contain !important;
+}
